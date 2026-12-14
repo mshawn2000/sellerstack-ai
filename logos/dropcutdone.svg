@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="DropCutDone — Peel">
+  <rect width="128" height="128" rx="27" fill="#20211e"/>
+  <defs>
+    <clipPath id="paper"><rect x="20" y="20" width="88" height="88" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#paper)">
+    <path fill="#777972" d="M20 20H108V108H20Z"/>
+    <path fill="#50514b" d="M20 20h11v11h-11ZM42 20h11v11h-11ZM64 20h11v11h-11ZM86 20h11v11h-11ZM31 31h11v11h-11ZM53 31h11v11h-11ZM75 31h11v11h-11ZM97 31h11v11h-11ZM20 42h11v11h-11ZM42 42h11v11h-11ZM64 42h11v11h-11ZM86 42h11v11h-11ZM31 53h11v11h-11ZM53 53h11v11h-11ZM75 53h11v11h-11ZM97 53h11v11h-11ZM20 64h11v11h-11ZM42 64h11v11h-11ZM64 64h11v11h-11ZM86 64h11v11h-11ZM31 75h11v11h-11ZM53 75h11v11h-11ZM75 75h11v11h-11ZM97 75h11v11h-11ZM20 86h11v11h-11ZM42 86h11v11h-11ZM64 86h11v11h-11ZM86 86h11v11h-11ZM31 97h11v11h-11ZM53 97h11v11h-11ZM75 97h11v11h-11ZM97 97h11v11h-11Z"/>
+    <path fill="#ff6034" d="M20 20H108V44Q108 51 101 58L58 101Q51 108 44 108H20Z"/>
+    <path fill="#fff9ed" d="M42 108C57 108 58 96 58 84V74Q58 58 74 58H84C96 58 108 57 108 42Q108 53 99 62L62 99Q53 108 42 108Z"/>
+  </g>
+</svg>
